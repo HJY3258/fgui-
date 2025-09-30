@@ -1,0 +1,11 @@
+{
+  "name": "BaseDataCopyAndPaste",
+  "displayName": "面板扩展",
+  "description": "基础数据的复制与粘贴",
+  "version": "1.0",
+  "author": {
+    "name": "Administrator"
+  },
+  "icon": "",
+  "main": "main.js"
+}
